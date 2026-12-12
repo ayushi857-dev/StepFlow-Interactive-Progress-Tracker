@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progress Steps</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Set up your account</h1>
+    <div class="steps" id="steps">
+      <div class="fill" id="fill"></div>
+      <div class="step active" data-s="0"><div class="dot">1</div><span>Profile</span></div>
+      <div class="step" data-s="1"><div class="dot">2</div><span>Plan</span></div>
+      <div class="step" data-s="2"><div class="dot">3</div><span>Review</span></div>
+      <div class="step" data-s="3"><div class="dot">4</div><span>Done</span></div>
+    </div>
+
+    <div class="panel">
+      <section class="pane show" data-p="0">
+        <h2>Tell us about you</h2>
+        <p>What should we call you?</p>
+        <input id="name" placeholder="Your full name" />
+      </section>
+      <section class="pane" data-p="1">
+        <h2>Choose a plan</h2>
+        <p>You can change this later.</p>
+        <div class="plan">
+          <label><input type="radio" name="plan" value="Free" checked /><b>Free</b><br><small>For personal use</small></label>
+          <label><input type="radio" name="plan" value="Pro" /><b>Pro</b><br><small>For teams and power users</small></label>
+        </div>
+      </section>
+      <section class="pane" data-p="2">
+        <h2>Review</h2>
+        <p id="review"></p>
+      </section>
+      <section class="pane success" data-p="3">
+        <svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="40" /><path d="M28 47 L40 58 L63 34" /></svg>
+        <h2>All set!</h2>
+        <p>Your account is ready. Welcome aboard.</p>
+      </section>
+    </div>
+
+    <div class="actions">
+      <button class="btn ghost" id="prev" disabled>Back</button>
+      <button class="btn" id="next">Next</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
